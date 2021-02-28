@@ -56,7 +56,7 @@ Dùng để lấy commit từ nhánh khác vào nhánh hiện tại
   - Git sẽ áp thực hiện việc fetch dữ liệu của repository và merge các thay đổi này vào tập tin dưới local.
   - Câu lệnh git pull sẽ có thể gây ra xung đột (conflict) trong khi merge.
 
-4. git reset (default = –mixed)
+# git reset (default = –mixed)
    `git reset <commit>`         : giữ lại các thay đổi
    `git reset --soft <commit>`  : Giữ lại các thay đổi
    `git reset --hard <commit>`  : Không giữ các đổi
