@@ -1,4 +1,4 @@
-# BRANCH
+### BRANCH
 1. Xóa nhánh beta, trên remote có tên origin
    `git push origin --delete beta`
 2. Kiểm tra các nhánh có trên remote
