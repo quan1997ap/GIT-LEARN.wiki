@@ -7,7 +7,7 @@
    VD: ghi đè toàn nhánh master ở remote, giống với master của local
    `git push --force origin master`
 
-# GIT PUSH
+### GIT PUSH
 1. Nếu là lần đầu tiên đẩy Local Repo lên Remote Repo => tạo liên kết giữ local & remote
    `git push -u origin master`
 2. Đẩy dữ liệu lên remote của nhánh master
@@ -17,7 +17,7 @@
 4. Đẩy tất cả các nhánh ở local lên server có tên origin:
    `git push origin --all`
 
-# Cherry-pick
+### Cherry-pick
 Dùng để lấy commit từ nhánh khác vào nhánh hiện tại
 1. Lấy 1 commit từ 1 brach bỏ vào master( git checkout master ) **
    1.1. Nếu muốn thêm 1 vài commit, không liên tục
@@ -36,12 +36,12 @@ Dùng để lấy commit từ nhánh khác vào nhánh hiện tại
     git cherry-pick <commit>`
 
 
-# Log
+### Git Log
 1. Show log
   `git log --oneline`
 
 
-# SO SÁNH "git fetch" và "git pull"
+### SO SÁNH "git fetch" và "git pull"
 1. Tổng quan
    ![](https://img.codehub.com.vn/post/fff4e84367341cd7981e4b7e619dfb8e.png)
 
@@ -56,7 +56,7 @@ Dùng để lấy commit từ nhánh khác vào nhánh hiện tại
   - Git sẽ áp thực hiện việc fetch dữ liệu của repository và merge các thay đổi này vào tập tin dưới local.
   - Câu lệnh git pull sẽ có thể gây ra xung đột (conflict) trong khi merge.
 
-# git reset (default = –mixed)
+### Git RESET (default = –mixed)
    `git reset <commit>`         : giữ lại các thay đổi
    `git reset --soft <commit>`  : Giữ lại các thay đổi
    `git reset --hard <commit>`  : Không giữ các đổi
