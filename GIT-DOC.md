@@ -17,7 +17,7 @@
 4. Đẩy tất cả các nhánh ở local lên server có tên origin:
    `git push origin --all`
 
-### Cherry-pick
+### CHERRY-PICK
 Dùng để lấy commit từ nhánh khác vào nhánh hiện tại
 1. Lấy 1 commit từ 1 brach bỏ vào master( git checkout master ) **
    1.1. Nếu muốn thêm 1 vài commit, không liên tục
@@ -57,11 +57,12 @@ Dùng để lấy commit từ nhánh khác vào nhánh hiện tại
   - Câu lệnh git pull sẽ có thể gây ra xung đột (conflict) trong khi merge.
 
 ### Git RESET (default = –mixed)
+  - Đưa code về trạng thái của commit : sử dụng kèm `git log`
    `git reset <commit>`         : giữ lại các thay đổi
    `git reset --soft <commit>`  : Giữ lại các thay đổi
    `git reset --hard <commit>`  : Không giữ các đổi
 
-   Sau khi reset muốn push lại nhánh
+  - Sau khi reset muốn push lại nhánh
    `git push -f origin MyBranch`
    
    
