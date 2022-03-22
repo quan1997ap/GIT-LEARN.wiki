@@ -9,24 +9,35 @@
 
 ### GIT PUSH
 1. Nếu là lần đầu tiên đẩy Local Repo lên Remote Repo => tạo liên kết giữ local & remote
-   `git push -u origin master`
+   
+    ```git push -u origin master```
+
 2. Đẩy dữ liệu lên remote của nhánh master
-   `git push`
+
+   ```git push```
+
 3. Đẩy lên một nhánh cụ thể
-   `git push origin main`
+
+   ```git push origin main```
+
 4. Đẩy tất cả các nhánh ở local lên server có tên origin:
-   `git push origin --all`
+
+   ```git push origin --all```
 
 ### CHERRY-PICK
 Dùng để lấy commit từ nhánh khác vào nhánh hiện tại
-1. Lấy 1 commit từ 1 brach bỏ vào master( git checkout master ) **
-   1.1. Nếu muốn thêm 1 vài commit, không liên tục
-        `git cherry-pick commit_id1 commit_id3`
+1. Lấy 1 commit từ 1 brach bỏ vào master( git checkout master )
 
-   1.2. Nếu muốn thêm 1 loạt commit lần lượt cạnh nhau
-        `git cherry-pick commit_id1...commit_id5`
+   **1.1. Nếu muốn thêm 1 vài commit, không liên tục**
 
-   1.3. Cherry-pick VS Merge
+        git cherry-pick commit_id1 commit_id3
+
+   **1.2. Nếu muốn thêm 1 loạt commit lần lượt cạnh nhau**
+
+        git cherry-pick commit_id1...commit_id5
+
+   **1.3. Cherry-pick VS Merge**
+
         - Cherry-pick có thể lấy nhiều commit, ở nhiều vị trí khác nhau.
         - Merge sẽ lấy commit cuối cùng để merge với nhau
         - git cherry-pick branch-X = git merge
