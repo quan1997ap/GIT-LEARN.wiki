@@ -17,3 +17,9 @@
 ## 2. merge **issue3** => **master**
 
 git checkout issue3
+
+
+## Bỏ merge
+```
+git merge --abort
+```
