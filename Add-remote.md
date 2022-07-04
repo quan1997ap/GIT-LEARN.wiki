@@ -1,0 +1,10 @@
+git branch --set-upstream-to=origin/master
+
+
+below is used to a add a new remote:
+
+```git remote add origin git@github.com:User/UserRepo.git```
+
+below is used to change the url of an existing remote repository:
+
+```git remote set-url origin git@github.com:User/UserRepo.git```
