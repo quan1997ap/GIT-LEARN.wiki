@@ -1,8 +1,8 @@
 **1. Set username, password**
 
 ```
-git config --global user.name "<username>"
-git config --global user.email "<email>"
+git config --global user.name "quan1997nt"
+git config --global user.email "quannt@gto-software.com"
 ```
 
 ```
