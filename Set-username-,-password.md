@@ -11,8 +11,8 @@ git config --global user.email "quan1997ap@gmail.com"
 ````
 
 ```
-git config --global user.name "<username>"
-git config --global user.email "<email>"
+config --global user.name "<username>"
+config --global user.email "<email>"
 ```
 
 
