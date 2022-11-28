@@ -1,7 +1,7 @@
 **1. Set username, password**
 
 ```
-git config --global user.name "quan1997nt"
+git config --global user.name "quannt1997"
 git config --global user.email "quannt@gto-software.com"
 ```
 
