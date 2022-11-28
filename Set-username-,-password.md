@@ -1,3 +1,5 @@
+Chú ý. Git ăn theo user => Nếu pull project theo user nào thì nên dùng user đó ( Xóa đi pull lại với đúng user )
+
 **1. Set username, password**
 
 ```
