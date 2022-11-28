@@ -11,14 +11,14 @@ git config --global user.email "quan1997ap@gmail.com"
 ````
 
 ```
-config --global user.name "<username>"
-config --global user.email "<email>"
+git config --global user.name "<username>"
+git config --global user.email "<email>"
 ```
 
 
 **2. git require nhập user/pw mỗi lần pull, push**
 ```
-run git config --global credential.helper wincred
+runt config --global credential.helper wincred
 run git pull
 ``
 Nhập username, password. Từ lần sau, sẽ không cần nhập lại nữa
