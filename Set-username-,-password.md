@@ -22,5 +22,10 @@ git config --global user.email "<email>"
 ```
 config --global credential.helper wincred
 git pull
-``
+```
 Nhập username, password. Từ lần sau, sẽ không cần nhập lại nữa
+
+**3. Tạo pass đăng nhập**
+
+https://stackoverflow.com/questions/68775869/message-support-for-password-authentication-was-removed-please-use-a-personal
+=> account cho git bash dạng "quan1997ap/ pass vừa gen"
