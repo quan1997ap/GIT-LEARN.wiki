@@ -1,3 +1,7 @@
+
+![image](https://user-images.githubusercontent.com/38683698/206984166-51646d00-3da9-4603-bd3c-84482de89374.png)
+
+
 ### BRANCH
 1. Xóa nhánh beta, trên remote có tên origin
    `git push origin --delete beta`
