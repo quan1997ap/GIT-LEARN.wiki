@@ -1,12 +1,29 @@
-# 1. Để đưa code về commit c14809fa
+# 1. Để đưa code về commit commitId_2
 ```
-git reset --hard c14809fa
+|--commitId_1   --- HEAD
+|--commitId_2 
+```
+
+
+```
+1. Không lấy các thay đổi ở commit commitId_1
+git reset --hard commitId_2 
+
+2. Lấy các thay đổi ở commit commitId_1
+git reset --soft commitId_2
+
+
+Push code ghi đè commit
 git push --force
 ```
 
 - Đang merge dở bỏ đi
 ```
 git reset --hard HEAD^
+
+Hoặc
+
+git merge --abort
 ```
 
 # 2. Đổi repo
