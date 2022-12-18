@@ -1,4 +1,4 @@
-# 1. Để đưa code về commit commitId_2
+### 1. Để đưa code về commit commitId_2
 ```
 |--commitId_1   --- HEAD
 |--commitId_2 
@@ -26,7 +26,7 @@ Hoặc
 git merge --abort
 ```
 
-# 2. Đổi repo
+### 2. Đổi repo
 git remote add origin https://github.com/quan1997ap/m24h.git
 
 1. git clone repo mới + giữ node module
