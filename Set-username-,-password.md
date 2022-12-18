@@ -25,7 +25,14 @@ git pull
 ```
 Nhập username, password. Từ lần sau, sẽ không cần nhập lại nữa
 
-**3. Tạo pass đăng nhập**
+**3. Tạo pass đăng nhập  git hub**
 
 https://stackoverflow.com/questions/68775869/message-support-for-password-authentication-was-removed-please-use-a-personal
 => account cho git bash dạng "quan1997ap/ pass vừa gen"
+![image](https://user-images.githubusercontent.com/38683698/208282229-76677ccf-e910-47d7-af2b-a631d931affa.png)
+![image](https://user-images.githubusercontent.com/38683698/208282235-3cc69da0-ff8f-4765-862e-b525a09b985a.png)
+![image](https://user-images.githubusercontent.com/38683698/208282240-0a29f9cc-b58d-4319-b2ab-24528adbc813.png)
+![image](https://user-images.githubusercontent.com/38683698/208282246-6980f0eb-57e8-4dd9-a3fa-65ffdf1f1098.png)
+
+
+
