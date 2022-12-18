@@ -1,4 +1,4 @@
-// https://backlog.com/git-tutorial/vn/stepup/stepup2_8.html 
+https://backlog.com/git-tutorial/vn/stepup/stepup2_8.html 
 ## Giống nhau
 - Đều để merge các commit
 
@@ -21,6 +21,7 @@ git rebase master
 ```
 
 **Bước 2.1: Xử lý CONFLICT**
+
 Sau khi đã chỉnh sửa chổ xung đột thì không commit, mà hãy chỉ định lựa chọn --continue trong lệnh rebase rồi thực hiện. Để tránh tạo nhiều commit
 ```
 git add myfile.txt
