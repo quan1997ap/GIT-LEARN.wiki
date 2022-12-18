@@ -1,3 +1,4 @@
+// https://backlog.com/git-tutorial/vn/stepup/stepup2_8.html 
 ## Giống nhau
 - Đều để merge các commit
 
@@ -9,10 +10,28 @@
 
 
 
-## 1. rebase issue3 => master
+## VD. Rebase master vào issue3
+**Bước 1:**
+Checkout các nhánh issue3 và master và pull code mới nhất
 
-* Switched to branch 'issue3' :  ```Switched to branch 'issue3'```
-```git rebase master```
+**Bước 2:**
+```
+git checkout issue3
+git rebase master
+```
+
+**Bước 2.1: Xử lý CONFLICT**
+Sau khi đã chỉnh sửa chổ xung đột thì không commit, mà hãy chỉ định lựa chọn --continue trong lệnh rebase rồi thực hiện. Để tránh tạo nhiều commit
+```
+git add myfile.txt
+git rebase --continue
+```
+
+**Note**
+If you would prefer to skip this patch, instead run "git rebase --skip".
+To check out the original branch and stop rebasing run "git rebase --abort".
+
+
 
 ## 2. merge **issue3** => **master**
 
