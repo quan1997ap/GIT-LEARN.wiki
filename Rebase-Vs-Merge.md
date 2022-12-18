@@ -30,6 +30,8 @@ git rebase --continue
 
 **Note**
 If you would prefer to skip this patch, instead run "git rebase --skip".
+
+Bỏ không rebase nữa
 To check out the original branch and stop rebasing run "git rebase --abort".
 
 
