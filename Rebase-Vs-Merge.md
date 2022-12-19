@@ -61,3 +61,6 @@ git merge master
 Bỏ merge
 git merge --abort
 ```
+
+## VD. Đổi tên commit 
+```git commit --amend```
