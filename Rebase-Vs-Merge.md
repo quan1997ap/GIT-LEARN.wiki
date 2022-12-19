@@ -1,4 +1,5 @@
 https://backlog.com/git-tutorial/vn/stepup/stepup2_8.html 
+https://xuanthulab.net/lenh-git-merge-va-rebase-gop-va-viet-lai-lich-su-commit.html
 ## Giống nhau
 - Đều để merge các commit
 
