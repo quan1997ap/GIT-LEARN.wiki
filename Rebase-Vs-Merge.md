@@ -1,5 +1,7 @@
 https://backlog.com/git-tutorial/vn/stepup/stepup2_8.html 
+
 https://xuanthulab.net/lenh-git-merge-va-rebase-gop-va-viet-lai-lich-su-commit.html
+
 ![Merge vs rebase](https://images.viblo.asia/024fc4ae-0262-446e-8f19-eefb22f82a62.png)
 
 ## Giống nhau
