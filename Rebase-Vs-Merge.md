@@ -3,6 +3,7 @@ https://backlog.com/git-tutorial/vn/stepup/stepup2_8.html
 - Đều để merge các commit
 
 ## Khác nhau
+**Merge** Các commit sẽ sắp xếp theo thời gian
 
 **Rebase** sẽ giúp loại bỏ những commit không cần thiết như khi sử dụng **git merge** và giúp tạo ra lịch sử commit có dạng tuyến tính, xuyên suốt project từ khi bắt đầu cho đến hiện tại. Ta có thể dễ dàng điều hướng và kiểm tra lịch sử project bằng **git log**.
 
