@@ -33,6 +33,7 @@ pass: là token vừa tạo
 repo: Xem trong mục clone project [HTTPS]
 ```
 ![image](https://user-images.githubusercontent.com/38683698/229301568-d6c63183-a4be-4789-ba04-685c7f80c62a.png)
+![image](https://user-images.githubusercontent.com/38683698/229301871-e8422b88-2f13-4362-bd5d-9364fc8241eb.png)
 
 
 
