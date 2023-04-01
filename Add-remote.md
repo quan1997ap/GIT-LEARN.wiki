@@ -1,4 +1,4 @@
-### Set Remote git
+### 1. Set Remote git
 
 git branch --set-upstream-to=origin/master
 
@@ -11,13 +11,13 @@ below is used to change the url of an existing remote repository:
 ```git remote set-url origin git@github.com:User/UserRepo.git```
 
 
-### Quản lý tài khoản git
+### 2. Quản lý tài khoản git
 
 ![image](https://user-images.githubusercontent.com/38683698/204179740-cc5bc740-2b26-40cc-8b76-25786379d0a3.png)
 
 
 
-### For 2FA-enabled users, a personal access token (PAT) must be used instead of a password
+### 3. For 2FA-enabled users, a personal access token (PAT) must be used instead of a password
 Pull push bằng access token
 
 **- Tạo mới token**
