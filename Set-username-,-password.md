@@ -20,7 +20,7 @@ git config --global user.email "<email>"
 
 **2. git require nhập user/pw mỗi lần pull, push**
 ```
-config --global credential.helper wincred
+git config --global credential.helper wincred
 git pull
 ```
 Nhập username, password. Từ lần sau, sẽ không cần nhập lại nữa
